@@ -13,15 +13,15 @@ export function Welcome() {
               <div className="flex items-center gap-4">
                   <img className="w-10 h-10 rounded-full" src="/images/profile-picture.png" title="เปลี่ยนเป็นรูปนักศึกษา" />
                   <div className="font-medium dark:text-white">
-                      <div>ชื่อ-สกุล: ..........</div>
-                      <div>รหัสนักศึกษา: ..........</div>
-                      <div className="text-sm text-gray-500 dark:text-gray-400">อีเมล: ..........</div>
+                      <div>ชื่อ-สกุล: นาย วริทธิ์ นิยมไทย </div>
+                      <div>รหัสนักศึกษา: 026730491011-5</div>
+                      <div className="text-sm text-gray-500 dark:text-gray-400">อีเมล: warit.niy@rmutto.ac.th</div>
                   </div>
               </div>
             </div>
           </div>
         </div>
-        <PetFooter stdname=".........." fburl=".........." />
+        <PetFooter stdname="Game" fburl="https://www.facebook.com/nyt.gxme" />
       </div>
     </>
   );
